@@ -19,4 +19,4 @@ Front-end developer from Gliwice, Poland, with 14 years of commercial experience
 
 #### Get in touch
 
-🌐 [onaczone.pl](https://onaczone.pl) · 💼 [LinkedIn](https://www.linkedin.com/in/paulina-brzezina-1a126396)
+🌐 [onaczone.pl](https://onaczone.pl) · 💼 [LinkedIn](https://www.linkedin.com/in/paulinabrzezina)
