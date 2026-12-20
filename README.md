@@ -16,7 +16,7 @@ Front-end developer from Gliwice, Poland, with 14 years of commercial experience
 
 #### Tech I use
 
-`React` `Next.js` `TypeScript` `JavaScript` `WordPress` `PHP` `Tailwind CSS` `SCSS` `GraphQL` `REST API` `Flutter` `Firebase` `Jest` `GitLab CI/CD` `Figma` `Claude Code` `LLM` `Azure OpenAI` `Function calling`
+`React` `Next.js` `TypeScript` `JavaScript` `WordPress` `PHP` `Tailwind CSS` `SCSS` `GraphQL` `REST API` `Firebase` `Jest` `GitLab CI/CD` `Figma` `Claude Code` `LLM` `Azure OpenAI` `Function calling`
 
 #### Get in touch
 
