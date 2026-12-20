@@ -1,13 +1,13 @@
-### Hi, I'm Paulina 👋
+### Hi, I'm Paulina
 
 Front-end developer from Gliwice, Poland, with 14 years of commercial experience. I build fast, accessible websites and web apps, from a Figma design all the way to production.
 
-- 🏢 At **Future Processing** I'm the lead developer of the company's marketing websites (future-processing.com and 10+ related sites): WordPress, JavaScript and React.
-- 🧠 I build LLM-powered tools for WordPress: a custom LLM harness behind an AI page builder in Elementor (Azure OpenAI, function calling, structured JSON output with validation and repair, a prompt router that cut the prompt from ~27k to ~6k tokens) and a machine-translation plugin on DeepL.
-- ⚡ I care about performance and accessibility. My optimisations raised the mobile Lighthouse score of future-processing.com from **35 to 80**.
-- 🧩 I've built **110+ custom CMS modules** that let the marketing team put together new pages on their own.
-- ⚛️ I've worked with React in production: a Gatsby front-end on headless WordPress with GraphQL, and standalone React components with Redux Toolkit.
-- 🤖 I work with AI every day (Claude Code). I plan the solution, drive the agent, then review and refine the code. That's how I built the projects below.
+- At **Future Processing** I'm the lead developer of the company's marketing websites (future-processing.com and 10+ related sites): WordPress, JavaScript and React.
+- I build LLM-powered tools for WordPress: a custom LLM harness behind an AI page builder in Elementor (Azure OpenAI, function calling, structured JSON output with validation and repair, a prompt router that cut the prompt from ~27k to ~6k tokens) and a machine-translation plugin on DeepL.
+- I care about performance and accessibility. My optimisations raised the mobile Lighthouse score of future-processing.com from **35 to 80**.
+- I've built **110+ custom CMS modules** that let the marketing team put together new pages on their own.
+- I've worked with React in production: a Gatsby front-end on headless WordPress with GraphQL, and standalone React components with Redux Toolkit.
+- I work with AI every day (Claude Code). I plan the solution, drive the agent, then review and refine the code. That's how I built the projects below.
 
 #### Featured projects
 
@@ -20,4 +20,4 @@ Front-end developer from Gliwice, Poland, with 14 years of commercial experience
 
 #### Get in touch
 
-🌐 [onaczone.pl](https://onaczone.pl) · 💼 [LinkedIn](https://www.linkedin.com/in/paulinabrzezina)
+[onaczone.pl](https://onaczone.pl) · [LinkedIn](https://www.linkedin.com/in/paulinabrzezina)
